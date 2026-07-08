@@ -27,7 +27,7 @@ public class BaseClass {
 			System.out.println("just for git change");
 		} else if (driver == null && browser.equalsIgnoreCase("firefox")) {
 			driver = new FirefoxDriver();
-			System.out.println("just for git change");
+			//System.out.println("just for git change");
 		} else if (driver == null && browser.equalsIgnoreCase("Edge"))
 			driver = new EdgeDriver();
 		driver.manage().window().maximize();
