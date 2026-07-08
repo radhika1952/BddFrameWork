@@ -24,8 +24,10 @@ public class BaseClass {
 		String browser= browser_maven!=null?browser_maven:browser_properties;
 		if (driver == null && browser.equalsIgnoreCase("chrome")) {
 			driver = new ChromeDriver();
+			System.out.println("just for git change");
 		} else if (driver == null && browser.equalsIgnoreCase("firefox")) {
 			driver = new FirefoxDriver();
+			System.out.println("just for git change");
 		} else if (driver == null && browser.equalsIgnoreCase("Edge"))
 			driver = new EdgeDriver();
 		driver.manage().window().maximize();
